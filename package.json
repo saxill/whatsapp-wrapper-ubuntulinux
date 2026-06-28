@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-desktop",
+  "version": "1.0.0",
+  "description": "Local desktop app for WhatsApp Web (web.whatsapp.com)",
+  "main": "main.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron . --no-sandbox --class=whatsapp-desktop --name=whatsapp-desktop",
+    "dev": "electron . --no-sandbox --enable-logging --class=whatsapp-desktop --name=whatsapp-desktop"
+  },
+  "devDependencies": {
+    "electron": "^42.5.0"
+  }
+}
